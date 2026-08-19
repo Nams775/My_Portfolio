@@ -2,7 +2,7 @@
 
 > A modern, animated portfolio showcasing my projects, skills, achievements, and journey in technology.
 
-🌐 **Live Portfolio:** [View Website](#)
+🌐 **Live Portfolio:** [View Website](https://namratha-portfolio-775.netlify.app/)
 
 ---
 
